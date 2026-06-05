@@ -1,0 +1,11 @@
+.env
+.DS_Store
+
+# Local build artifacts
+chirpy
+out
+bin/
+dist/
+
+# Go tooling
+coverage.out
